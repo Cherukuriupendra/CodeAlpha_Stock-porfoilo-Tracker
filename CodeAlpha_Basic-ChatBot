@@ -1,1 +1,32 @@
 
+# Let's build a simple rule-based chatbot that responds to predefined greetings and farewells.
+
+# First, we'll define the chatbot_response function that contains the logic for how the chatbot will reply based on user input.
+
+def chatbot_response(user_input):
+    user_input = user_input.lower() # Convert input to lowercase for easier matching
+
+    if "hello" in user_input or "hi" in user_input:
+        return "Hi there! How can I help you today?"
+    elif "how are you" in user_input:
+        return "I'm a bot, so I don't have feelings, but I'm functioning perfectly!"
+    elif "bye" in user_input or "goodbye" in user_input:
+        return "Goodbye! Have a great day!"
+    elif "name" in user_input:
+        return "I am a simple rule-based chatbot."
+    else:
+        return "I'm sorry, I don't understand that. Can you rephrase?"
+
+
+# Now, let's create a loop to interact with the chatbot. Type 'bye' or 'goodbye' to exit the conversation.
+
+print("Chatbot: Hello! Type 'bye' to exit.")
+
+while True:
+    user_message = input("You: ")
+    if "bye" in user_message.lower() or "goodbye" in user_message.lower():
+        print("Chatbot: Goodbye! Have a great day!")
+        break
+    else:
+        response = chatbot_response(user_message)
+        print(f"Chatbot: {response}")
