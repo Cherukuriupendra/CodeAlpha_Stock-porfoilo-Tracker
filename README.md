@@ -5,12 +5,18 @@ Features
 Customizable Stock Prices: Easily update stock prices within the stock_prices dictionary.
 Interactive Portfolio Input: Users can input stock symbols and quantities for their portfolio.
 Investment Calculation: Automatically calculates the total value of the portfolio and individual stock investments.
+
+
 Data Persistence: Saves a summary of the portfolio and investment details to a .txt file.
 Visual Distribution: Generates a pie chart to illustrate the percentage distribution of investments across different stocks.
 Technologies Used
+
 Python: The core programming language.
+
 matplotlib: For generating the pie chart visualization.
+
 Dictionaries: Used for efficient storage and retrieval of stock prices and portfolio data.
+
 Basic File I/O: For saving portfolio summaries.
 How to Use
 Clone the repository:
